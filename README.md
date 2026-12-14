@@ -313,4 +313,9 @@ For the archived code release accompanying this work, please cite the version-sp
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+The [MIT License](LICENSE) permits commercial use, modification, and redistribution
+of the software. Include the copyright and permission notices in all copies or
+substantial portions of the software.
+
+For the benchmarks, see [Data availability](DATA_AVAILABILITY.md) for sources
+and upstream license terms.
